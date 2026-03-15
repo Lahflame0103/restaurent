@@ -1,0 +1,210 @@
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  19:11:23
+  Served by : nkiri
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+-------------------------------------------
+  TOTAL:                   M  18.99
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  19:11:25
+  Served by : nkiri
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+  Roast Chicken            M  14.99
+-------------------------------------------
+  TOTAL:                   M  33.98
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  19:11:27
+  Served by : nkiri
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+  Roast Chicken            M  14.99
+  Caesar Salad             M   9.99
+-------------------------------------------
+  TOTAL:                   M  43.97
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  19:11:28
+  Served by : nkiri
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+  Roast Chicken            M  14.99
+  Caesar Salad             M   9.99
+  Beef Lasagna             M  13.99
+-------------------------------------------
+  TOTAL:                   M  57.96
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  19:11:29
+  Served by : nkiri
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+  Roast Chicken            M  14.99
+  Caesar Salad             M   9.99
+  Beef Lasagna             M  13.99
+  Lamb Stew                M  15.99
+-------------------------------------------
+  TOTAL:                   M  73.95
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  19:11:43
+  Served by : nkiri
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+  Roast Chicken            M  14.99
+  Caesar Salad             M   9.99
+  Beef Lasagna             M  13.99
+  Lamb Stew                M  15.99
+  [DESSERT]
+  Creme Brulee             M   8.99
+-------------------------------------------
+  TOTAL:                   M  82.94
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  19:11:50
+  Served by : nkiri
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+  Roast Chicken            M  14.99
+  Caesar Salad             M   9.99
+  Beef Lasagna             M  13.99
+  Lamb Stew                M  15.99
+  [DESSERT]
+  Cheesecake               M   7.99
+-------------------------------------------
+  TOTAL:                   M  81.94
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  19:11:52
+  Served by : nkiri
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+  Roast Chicken            M  14.99
+  Caesar Salad             M   9.99
+  Beef Lasagna             M  13.99
+  Lamb Stew                M  15.99
+  [DESSERT]
+  Creme Brulee             M   8.99
+-------------------------------------------
+  TOTAL:                   M  82.94
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 15-Mar-2026  19:25:38
+  Served by : you
+-------------------------------------------
+  [DINNER]
+  Roast Chicken            M  14.99
+-------------------------------------------
+  TOTAL:                   M  14.99
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 15-Mar-2026  19:25:42
+  Served by : you
+-------------------------------------------
+  [DINNER]
+  Roast Chicken            M  14.99
+  [DESSERT]
+  Cheesecake               M   7.99
+-------------------------------------------
+  TOTAL:                   M  22.98
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+

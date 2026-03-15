@@ -1,0 +1,81 @@
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  16:12:38
+  Served by : dee
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+-------------------------------------------
+  TOTAL:                   M  18.99
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  16:12:40
+  Served by : dee
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+  Roast Chicken            M  14.99
+-------------------------------------------
+  TOTAL:                   M  33.98
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  16:12:42
+  Served by : dee
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+  Roast Chicken            M  14.99
+  [DESSERT]
+  Ice Cream Sundae         M   5.99
+-------------------------------------------
+  TOTAL:                   M  39.97
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+
+===========================================
+          LA MAISON RESTAURANT            
+          Fine Dining Experience          
+===========================================
+  Date/Time : 14-Mar-2026  16:12:46
+  Served by : dee
+-------------------------------------------
+  [DINNER]
+  Grilled Steak            M  18.99
+  Roast Chicken            M  14.99
+  [DESSERT]
+  Ice Cream Sundae         M   5.99
+  [DRINK]
+  Fresh Juice              M   3.99
+-------------------------------------------
+  TOTAL:                   M  43.96
+  Cash Tendered:           M   0.00
+  Change:                  M   0.00
+===========================================
+     Thank you for dining with us!        
+===========================================
+
+

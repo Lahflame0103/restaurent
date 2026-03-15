@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane
+        xmlns="http://javafx.com/javafx/21"
+        xmlns:fx="http://javafx.com/fxml/1"
+        fx:controller="com.example.demo3.POSController"
+        prefHeight="720.0" prefWidth="1150.0"
+        style="-fx-background-color: #091547;">
+
+    <!-- ═══════════ TOP HEADER ═══════════ -->
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="14.0"
+              style="-fx-background-color: linear-gradient(to right, #071240, #0E1E6E);
+                     -fx-border-color: #C9A84C;
+                     -fx-border-width: 0 0 2 0;">
+            <padding><Insets bottom="13.0" left="22.0" right="22.0" top="13.0"/></padding>
+
+            <Label text="🍽" style="-fx-font-size: 32;"/>
+
+            <VBox spacing="1.0">
+                <Label text="LA MAISON"
+                       style="-fx-text-fill: #C9A84C;
+                              -fx-font-size: 22;
+                              -fx-font-weight: bold;
+                              -fx-effect: dropshadow(gaussian, rgba(201,168,76,0.65), 7, 0, 0, 0);"/>
+                <Label text="Restaurant Point of Sale"
+                       style="-fx-text-fill: #7788BB; -fx-font-style: italic; -fx-font-size: 11;"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label fx:id="clockLabel" text="🕐 00:00:00"
+                   style="-fx-text-fill: #C9A84C; -fx-font-size: 14; -fx-font-weight: bold;"/>
+
+            <Button text="🚪 Logout" onAction="#onLogout"
+                    style="-fx-background-color: #1A2E80;
+                           -fx-text-fill: #C9A84C;
+                           -fx-font-size: 12;
+                           -fx-font-weight: bold;
+                           -fx-background-radius: 14;
+                           -fx-border-color: #C9A84C;
+                           -fx-border-width: 1;
+                           -fx-border-radius: 14;
+                           -fx-padding: 7 13 7 13;
+                           -fx-cursor: hand;"/>
+        </HBox>
+    </top>
+
+    <!-- ═══════════ LEFT: MENU PANEL ═══════════ -->
+    <left>
+        <ScrollPane fitToWidth="true" prefWidth="310.0"
+                    style="-fx-background: transparent; -fx-background-color: transparent;">
+            <VBox spacing="13.0"
+                  style="-fx-background-color: #0A1755;">
+                <padding><Insets bottom="18.0" left="14.0" right="14.0" top="18.0"/></padding>
+
+                <!-- DINNER header -->
+                <Label text="🍽  DINNER"
+                       maxWidth="Infinity"
+                       style="-fx-text-fill: #C9A84C;
+                              -fx-font-size: 13;
+                              -fx-font-weight: bold;
+                              -fx-padding: 5 9 5 9;
+                              -fx-background-color: rgba(201,168,76,0.12);
+                              -fx-background-radius: 5;
+                              -fx-border-color: #C9A84C;
+                              -fx-border-width: 0 0 0 3;
+                              -fx-border-radius: 0;"/>
+
+                <CheckBox fx:id="cbSteak"    text="🥩 Grilled Steak     •  M 18.99" onAction="#onItemChanged"
+                          style="-fx-text-fill: #C8D5EE; -fx-font-size: 13;"/>
+                <CheckBox fx:id="cbChicken"  text="🍗 Roast Chicken    •  M 14.99" onAction="#onItemChanged"
+                          style="-fx-text-fill: #C8D5EE; -fx-font-size: 13;"/>
+                <CheckBox fx:id="cbSalmon"   text="🐟 Baked Salmon     •  M 16.99" onAction="#onItemChanged"
+                          style="-fx-text-fill: #C8D5EE; -fx-font-size: 13;"/>
+                <CheckBox fx:id="cbSalad"    text="🥗 Caesar Salad      •  M  9.99" onAction="#onItemChanged"
+                          style="-fx-text-fill: #C8D5EE; -fx-font-size: 13;"/>
+                <CheckBox fx:id="cbLasagna"  text="🍝 Beef Lasagna     •  M 13.99" onAction="#onItemChanged"
+                          style="-fx-text-fill: #C8D5EE; -fx-font-size: 13;"/>
+                <CheckBox fx:id="cbStew"     text="🍲 Lamb Stew          •  M 15.99" onAction="#onItemChanged"
+                          style="-fx-text-fill: #C8D5EE; -fx-font-size: 13;"/>
+
+                <Separator style="-fx-background-color: #1E3080;"/>
+
+                <!-- DESSERT header -->
+                <Label text="🍰  DESSERT  (choose one)"
+                       maxWidth="Infinity"
+                       style="-fx-text-fill: #E8C96A;
+                              -fx-font-size: 13;
+                              -fx-font-weight: bold;
+                              -fx-padding: 5 9 5 9;
+                              -fx-background-color: rgba(232,201,106,0.10);
+                              -fx-background-radius: 5;
+                              -fx-border-color: #E8C96A;
+                              -fx-border-width: 0 0 0 3;"/>
+
+                <RadioButton fx:id="rbCheesecake"  text="🍰 Cheesecake           •  M 7.99" onAction="#onItemChanged"
+                             style="-fx-text-fill: #C8D5EE; -fx-font-size: 13;"/>
+                <RadioButton fx:id="rbCremeBrulee" text="🍮 Crème Brûlée         •  M 8.99" onAction="#onItemChanged"
+                             style="-fx-text-fill: #C8D5EE; -fx-font-size: 13;"/>
+                <RadioButton fx:id="rbLavaCake"    text="🧁 Choc Lava Cake      •  M 6.99" onAction="#onItemChanged"
+                             style="-fx-text-fill: #C8D5EE; -fx-font-size: 13;"/>
+                <RadioButton fx:id="rbIceCream"    text="🍨 Ice Cream Sundae  •  M 5.99" onAction="#onItemChanged"
+                             style="-fx-text-fill: #C8D5EE; -fx-font-size: 13;"/>
+                <RadioButton fx:id="rbAppleTart"   text="🥧 Apple Tart             •  M 7.49" onAction="#onItemChanged"
+                             style="-fx-text-fill: #C8D5EE; -fx-font-size: 13;"/>
+
+                <Separator style="-fx-background-color: #1E3080;"/>
+
+                <!-- DRINKS header -->
+                <Label text="🥤  DRINKS"
+                       maxWidth="Infinity"
+                       style="-fx-text-fill: #A8C4E8;
+                              -fx-font-size: 13;
+                              -fx-font-weight: bold;
+                              -fx-padding: 5 9 5 9;
+                              -fx-background-color: rgba(168,196,232,0.10);
+                              -fx-background-radius: 5;
+                              -fx-border-color: #A8C4E8;
+                              -fx-border-width: 0 0 0 3;"/>
+
+                <ComboBox fx:id="drinksCombo"
+                          maxWidth="Infinity"
+                          onAction="#onItemChanged"
+                          style="-fx-background-color: #071240;
+                                 -fx-text-fill: white;
+                                 -fx-border-color: #2A4099;
+                                 -fx-border-radius: 6;
+                                 -fx-background-radius: 6;
+                                 -fx-font-size: 13;"/>
+            </VBox>
+        </ScrollPane>
+    </left>
+
+    <!-- ═══════════ CENTER: RECEIPT ═══════════ -->
+    <center>
+        <VBox spacing="12.0"
+              style="-fx-background-color: #091547;">
+            <padding><Insets bottom="18.0" left="18.0" right="18.0" top="18.0"/></padding>
+
+            <Label text="📋  CURRENT ORDER"
+                   style="-fx-text-fill: #C9A84C; -fx-font-size: 15; -fx-font-weight: bold;"/>
+
+            <TextArea fx:id="receiptArea"
+                      editable="false"
+                      prefRowCount="22"
+                      VBox.vgrow="ALWAYS"
+                      style="-fx-control-inner-background: #071240;
+                             -fx-text-fill: #C8D5EE;
+                             -fx-font-family: 'Courier New';
+                             -fx-font-size: 13;
+                             -fx-border-color: #C9A84C;
+                             -fx-border-width: 1;
+                             -fx-border-radius: 8;
+                             -fx-background-radius: 8;
+                             -fx-opacity: 0.9;"/>
+
+            <Label fx:id="totalLabel"
+                   text="TOTAL:  M 0.00"
+                   maxWidth="Infinity"
+                   alignment="CENTER_RIGHT"
+                   style="-fx-text-fill: #C9A84C;
+                          -fx-font-size: 20;
+                          -fx-font-weight: bold;
+                          -fx-padding: 7 13 7 13;
+                          -fx-background-color: rgba(201,168,76,0.12);
+                          -fx-background-radius: 7;
+                          -fx-border-color: #C9A84C;
+                          -fx-border-width: 1;
+                          -fx-border-radius: 7;"/>
+        </VBox>
+    </center>
+
+    <!-- ═══════════ RIGHT: PAYMENT PANEL ═══════════ -->
+    <right>
+        <VBox spacing="14.0" prefWidth="230.0"
+              style="-fx-background-color: #0A1755;
+                     -fx-border-color: #C9A84C;
+                     -fx-border-width: 0 0 0 1.5;">
+            <padding><Insets bottom="18.0" left="18.0" right="18.0" top="18.0"/></padding>
+
+            <Label text="💳  PAYMENT"
+                   style="-fx-text-fill: #C9A84C; -fx-font-size: 15; -fx-font-weight: bold;"/>
+
+            <Label text="Cash Tendered (M):"
+                   style="-fx-text-fill: #8898CC; -fx-font-size: 12;"/>
+
+            <TextField fx:id="cashField"
+                       promptText="0.00"
+                       onKeyReleased="#onCashTyped"
+                       style="-fx-background-color: #071240;
+                              -fx-text-fill: white;
+                              -fx-prompt-text-fill: #445599;
+                              -fx-background-radius: 7;
+                              -fx-border-color: #C9A84C;
+                              -fx-border-width: 1;
+                              -fx-border-radius: 7;
+                              -fx-padding: 9 13 9 13;
+                              -fx-font-size: 14;"/>
+
+            <Separator style="-fx-background-color: #C9A84C; -fx-opacity: 0.45;"/>
+
+            <Label fx:id="changeLabel"
+                   text="Change:  M 0.00"
+                   maxWidth="Infinity"
+                   style="-fx-text-fill: #7BE0A0;
+                          -fx-font-size: 15;
+                          -fx-font-weight: bold;
+                          -fx-padding: 7 9 7 9;
+                          -fx-background-color: rgba(123,224,160,0.08);
+                          -fx-background-radius: 7;"/>
+
+            <Separator style="-fx-background-color: #C9A84C; -fx-opacity: 0.45;"/>
+
+            <!-- Save Receipt -->
+            <Button text="💾  Save Receipt"
+                    maxWidth="Infinity" onAction="#onSaveReceipt"
+                    style="-fx-background-color: #1A5C36;
+                           -fx-text-fill: #7BE0A0;
+                           -fx-font-size: 12;
+                           -fx-font-weight: bold;
+                           -fx-background-radius: 18;
+                           -fx-border-color: #7BE0A0;
+                           -fx-border-width: 1;
+                           -fx-border-radius: 18;
+                           -fx-padding: 9 0 9 0;
+                           -fx-cursor: hand;"/>
+
+            <!-- Reset -->
+            <Button text="🔄  New Order"
+                    maxWidth="Infinity" onAction="#onReset"
+                    style="-fx-background-color: #5C1A1A;
+                           -fx-text-fill: #FF9999;
+                           -fx-font-size: 12;
+                           -fx-font-weight: bold;
+                           -fx-background-radius: 18;
+                           -fx-border-color: #FF9999;
+                           -fx-border-width: 1;
+                           -fx-border-radius: 18;
+                           -fx-padding: 9 0 9 0;
+                           -fx-cursor: hand;"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <!-- Exit -->
+            <Button text="❌  Exit Application"
+                    maxWidth="Infinity" onAction="#onExit"
+                    style="-fx-background-color: #1A2455;
+                           -fx-text-fill: #7788BB;
+                           -fx-font-size: 12;
+                           -fx-font-weight: bold;
+                           -fx-background-radius: 18;
+                           -fx-border-color: #2A3A6A;
+                           -fx-border-width: 1;
+                           -fx-border-radius: 18;
+                           -fx-padding: 9 0 9 0;
+                           -fx-cursor: hand;"/>
+        </VBox>
+    </right>
+
+    <!-- ═══════════ BOTTOM STATUS BAR ═══════════ -->
+    <bottom>
+        <HBox style="-fx-background-color: #071240;
+                     -fx-border-color: #C9A84C;
+                     -fx-border-width: 1 0 0 0;">
+            <padding><Insets bottom="5.0" left="14.0" right="14.0" top="5.0"/></padding>
+
+            <Label fx:id="statusLabel"
+                   text="✅  Ready — Welcome to La Maison!"
+                   style="-fx-text-fill: #7788BB; -fx-font-size: 11;"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label text="La Maison POS v1.0  |  BIOP2210"
+                   style="-fx-text-fill: #2A3A6A; -fx-font-size: 10;"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

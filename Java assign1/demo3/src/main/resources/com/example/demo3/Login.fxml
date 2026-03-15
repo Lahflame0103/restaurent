@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane
+        xmlns="http://javafx.com/javafx/21"
+        xmlns:fx="http://javafx.com/fxml/1"
+        fx:controller="com.example.demo3.LoginController"
+        prefHeight="640.0" prefWidth="480.0"
+        style="-fx-background-color: linear-gradient(to bottom, #091547, #1B2F8A, #091547);">
+
+    <VBox fx:id="loginCard"
+          alignment="CENTER"
+          maxWidth="390.0"
+          opacity="0.0"
+          spacing="13.0"
+          style="-fx-background-color: #0E1E6E;
+                 -fx-background-radius: 14;
+                 -fx-border-color: #C9A84C;
+                 -fx-border-width: 2;
+                 -fx-border-radius: 14;
+                 -fx-effect: dropshadow(gaussian, rgba(201,168,76,0.6), 26, 0, 0, 0);">
+        <padding>
+            <Insets bottom="44.0" left="50.0" right="50.0" top="40.0"/>
+        </padding>
+
+        <!-- Logo -->
+        <Label fx:id="logoLabel" text="🍽"
+               style="-fx-font-size: 58;"/>
+
+        <!-- Name -->
+        <Label text="LA MAISON"
+               style="-fx-text-fill: #C9A84C;
+                      -fx-font-size: 30;
+                      -fx-font-weight: bold;
+                      -fx-effect: dropshadow(gaussian, rgba(201,168,76,0.7), 10, 0, 0, 0);">
+            <font><Font name="Georgia Bold" size="30.0"/></font>
+        </Label>
+
+        <Label text="Fine Dining Experience"
+               style="-fx-text-fill: #8898CC; -fx-font-style: italic; -fx-font-size: 12;"/>
+
+        <Separator style="-fx-background-color: #C9A84C; -fx-opacity: 0.55;"/>
+
+        <!-- Username -->
+        <Label text="USERNAME" maxWidth="Infinity"
+               style="-fx-text-fill: #C9A84C; -fx-font-size: 10; -fx-font-weight: bold;"/>
+
+        <TextField fx:id="usernameField"
+                   promptText="Enter username"
+                   onAction="#onUsernameEnter"
+                   style="-fx-background-color: #071240;
+                          -fx-text-fill: white;
+                          -fx-prompt-text-fill: #445599;
+                          -fx-background-radius: 7;
+                          -fx-border-color: #2A4099;
+                          -fx-border-radius: 7;
+                          -fx-padding: 9 13 9 13;
+                          -fx-font-size: 13;"/>
+
+        <!-- Password -->
+        <Label text="PASSWORD" maxWidth="Infinity"
+               style="-fx-text-fill: #C9A84C; -fx-font-size: 10; -fx-font-weight: bold;"/>
+
+        <PasswordField fx:id="passwordField"
+                       promptText="Enter password"
+                       onAction="#onLoginClicked"
+                       style="-fx-background-color: #071240;
+                              -fx-text-fill: white;
+                              -fx-prompt-text-fill: #445599;
+                              -fx-background-radius: 7;
+                              -fx-border-color: #2A4099;
+                              -fx-border-radius: 7;
+                              -fx-padding: 9 13 9 13;
+                              -fx-font-size: 13;"/>
+
+        <!-- Error -->
+        <Label fx:id="errorLabel" maxWidth="Infinity"
+               style="-fx-text-fill: #FF6B6B; -fx-font-size: 12;"
+               visible="false" managed="false"/>
+
+        <!-- Login Button -->
+        <Button fx:id="loginButton" text="🔓  LOGIN"
+                maxWidth="Infinity" onAction="#onLoginClicked"
+                style="-fx-background-color: linear-gradient(to right, #B8922A, #E8C96A, #B8922A);
+                       -fx-text-fill: #071240;
+                       -fx-font-size: 14;
+                       -fx-font-weight: bold;
+                       -fx-background-radius: 22;
+                       -fx-padding: 11 0 11 0;
+                       -fx-cursor: hand;
+                       -fx-effect: dropshadow(gaussian, rgba(201,168,76,0.5), 8, 0, 0, 0);"/>
+
+        <Separator style="-fx-background-color: #2A4099; -fx-opacity: 0.5;"/>
+
+        <!-- Register Link -->
+        <HBox alignment="CENTER" spacing="5.0">
+            <Label text="New staff member?"
+                   style="-fx-text-fill: #8898CC; -fx-font-size: 12;"/>
+            <Button text="Register Here" onAction="#onGoToRegister"
+                    style="-fx-background-color: transparent;
+                           -fx-text-fill: #C9A84C;
+                           -fx-font-size: 12;
+                           -fx-font-weight: bold;
+                           -fx-cursor: hand;
+                           -fx-padding: 0;"/>
+        </HBox>
+
+        <Label text="Demo: admin / admin123"
+               style="-fx-text-fill: #2A3A6A; -fx-font-size: 11;"/>
+    </VBox>
+
+</StackPane>
